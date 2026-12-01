@@ -175,5 +175,6 @@ _(they seem to be all only partially working)_
 - [Enhancv Resume Checker](https://enhancv.com/resources/resume-checker/)
 - [SkillSyncer ATS Resume Checker](https://skillsyncer.com/features/ats-resume-checker)
 - [Resume Worded Resume Scanner](https://resumeworded.com/resume-scanner)
+- [FixerCV ATS Resume Checker](https://www.fixercv.com/ats-resume-checker) - free, no sign-up, checks a resume against a job ad - *suggested by @orhansavash*
 
 **but keep in mind →** [Gergely Orosz on Twitter](https://twitter.com/GergelyOrosz/status/1598716891610087425)
