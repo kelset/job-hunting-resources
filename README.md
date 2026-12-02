@@ -152,11 +152,12 @@
 
 ### 🌍 Remote Specific
 
-- [Remote Friendly](https://remotefriendly.com/)
+- [Remote Friendly](https://remotefriendly.com/) - Check the employer's page for current openings.
 - [Remote OK](https://remoteok.com/)
 - [We Work Remotely](https://weworkremotely.com/)
 - [Remote Jobs](https://remotejobs.com/)
 - [Full Remote (Italian)](https://fullremote.it/) 🇮🇹
+- [WorkinVirtual U.S. Nationwide Remote Jobs](https://workinvirtual.com/us-nationwide-remote-jobs/) - Lists postings labeled U.S. nationwide and shows how to apply. Confirm location and hours in the original posting. *Suggested by @bstn001 (WorkinVirtual).*
 
 # THE EXTRA STEP
 
