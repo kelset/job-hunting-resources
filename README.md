@@ -157,6 +157,7 @@
 - [We Work Remotely](https://weworkremotely.com/)
 - [Remote Jobs](https://remotejobs.com/)
 - [Full Remote (Italian)](https://fullremote.it/) 🇮🇹
+- [AI Gig Scout](https://aigigscout.com) - Free listing site for remote AI training, data annotation and evaluation gigs. - *suggested by @FrancoisBit*
 
 # THE EXTRA STEP
 
