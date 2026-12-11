@@ -110,6 +110,7 @@
 - [Resumey.Pro](https://resumey.pro/)
 - [Open Resume](https://www.open-resume.com/)
 - [Resumx](https://resumx.dev)
+- [Doc Tool Shed Résumé Builder](https://doctoolshed.com/resume/) - Build and download a résumé in Word or PDF without an account. *Suggested by @justproject1.*
 
 ### 🤖How To Use Chat Gpt
 
