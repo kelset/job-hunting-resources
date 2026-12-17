@@ -85,6 +85,7 @@
 - [Engage AI](https://engage-ai.co/)
 - [Yoodli AI](https://app.yoodli.ai/)
 - [Kickresume](https://www.kickresume.com/en/)
+- [OpeningsFirst](https://openingsfirst.com/) (new jobs from 150,000+ company career pages in the US and India, also as a ChatGPT and Claude app)
 
 ### 🖍️ Internships & Similar
 
