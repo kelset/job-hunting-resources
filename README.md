@@ -157,6 +157,7 @@
 - [We Work Remotely](https://weworkremotely.com/)
 - [Remote Jobs](https://remotejobs.com/)
 - [Full Remote (Italian)](https://fullremote.it/) 🇮🇹
+- [HealthVietnam Jobs](https://healthvietnam.com/jobs/location/hybrid) (Vietnam HealthTech & healthcare remote/hybrid roles) - *suggested by @pluginmd*
 
 # THE EXTRA STEP
 
