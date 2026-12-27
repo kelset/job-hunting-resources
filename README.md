@@ -175,5 +175,6 @@ _(they seem to be all only partially working)_
 - [Enhancv Resume Checker](https://enhancv.com/resources/resume-checker/)
 - [SkillSyncer ATS Resume Checker](https://skillsyncer.com/features/ats-resume-checker)
 - [Resume Worded Resume Scanner](https://resumeworded.com/resume-scanner)
+- [JobBlynt ATS Resume Check](https://jobblynt.com/jobblynt/ats-resume-check/) - shows the text a program gets out of your file, in English, German and Thai - _suggested by @gerrywalter-ai-engineering_
 
 **but keep in mind →** [Gergely Orosz on Twitter](https://twitter.com/GergelyOrosz/status/1598716891610087425)
