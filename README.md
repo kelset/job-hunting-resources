@@ -140,6 +140,7 @@
 - [Wellfound (formerly AngelList)](https://wellfound.com/)
 - [TrueUp](https://www.trueup.io/)
   - An AI-improved version of basically a mix of those above
+- [DeveloperJobs.io](https://developerjobs.io/) - Job board for software developers - *suggested by @cacholog*
 
 ### 🧩Open Source Specific
 
