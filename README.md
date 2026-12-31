@@ -140,6 +140,8 @@
 - [Wellfound (formerly AngelList)](https://wellfound.com/)
 - [TrueUp](https://www.trueup.io/)
   - An AI-improved version of basically a mix of those above
+- [Remoet](https://www.remoet.dev/) - *suggested by @ugglr*
+  - Tech jobs from companies' own careers pages, rechecked daily, with tech stack and remote filters
 
 ### 🧩Open Source Specific
 
